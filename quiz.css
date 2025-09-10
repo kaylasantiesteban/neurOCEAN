@@ -1,0 +1,161 @@
+.title{
+  color:#3f6ca9;
+  background-color:#aacdfd;
+  padding:20px;
+  display: flex;
+  justify-content:center;
+  font-size: 50px;
+  background-size: 1000px;
+}
+
+body {
+  margin: 0px;
+  background-color: #aacdfd;
+}
+
+.questions{
+  color:white;
+  background-color: #3f6ca9;
+  padding:40px;
+  font-size:20px;
+}
+
+.result{
+  color:white;
+  background-color:#6494d7;
+  padding:20px;
+}
+
+.result-container{
+  background-color:#6494d7;
+  padding:20px;
+}
+
+.submit-container{
+  padding:20px;
+}
+
+.submit-container{
+  display:flex;
+  justify-content:row;
+  background-color:#aacdfd;
+  padding:30px;
+  color:white;
+  font-size:20px;
+}
+
+.sub-btn{
+  background-color: white ; 
+  color: #d9a964; 
+  border: transparent;
+}
+
+.sub-btn:hover {
+  background-color: #d9a964 ;
+  color: white;
+}
+
+.sub-btn {
+    font-family: 'Quicksand', sans-serif;
+    background-color:white;
+    color:#d9a964;
+    border-radius: 10px;
+  -moz-border-radius: 10px;
+  -webkit-border-radius: 10px;
+  width: 250px;
+ 
+        height: 50px;
+  font-size:30px;
+}
+
+.submit-btn{
+        display:flex;
+  justify-content: flex-end;
+  margin-right: 30px;
+  padding:30px;
+}
+
+.header{
+  display:flex;
+}
+
+.title{
+  margin-left: 150px;
+}
+
+
+.logo-btn{
+            background-image: url(
+'hhttps://cdn.glitch.com/196dcd99-4b66-489d-9972-9d552946559a%2FIMG_4359.PNG?v=1623963854188');
+  border: transparent;
+  padding: 0;
+border: none;
+background: none;
+  padding:10px;
+}
+
+.logo:hover {
+  background-color: #aacdfd ;
+  color: white;
+}
+
+.logo {
+    font-family: 'Quicksand', sans-serif;
+    background-color:#aacdfd ;
+    color:#3f6ca9;
+  border: transparent;
+  padding:10px;
+}
+
+/* Style all font awesome icons */
+.fa {
+  padding: 20px;
+  font-size: 30px;
+  width: 30px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 90%;
+}
+
+/* Add a hover effect if you want */
+.fa:hover {
+  opacity: 0.7;
+}
+
+/* Set a specific color for each brand */
+
+/* Facebook */
+.fa-facebook {
+  width: 20px;
+  margin: 20px;
+  background: #3B5998;
+  color: white;
+}
+
+/* Twitter */
+.fa-twitter {
+  width: 20px;
+  margin: 20px;
+  background: #55ACEE;
+  color: white;
+}
+/* instagram */
+.fa-instagram {
+  margin: 20px;
+  width: 20px;
+  background: #d9a964;
+  color: white;
+}
+
+.socials {
+  padding: 20px;
+  background-color: #3f6ca9;
+  display: flex;
+  flex-direction: row;
+}
+
+.email {
+  padding: 10px;
+  color: white;
+  padding-left: 20px;
+}

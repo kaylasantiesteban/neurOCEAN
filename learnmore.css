@@ -1,0 +1,246 @@
+body{
+  margin: 0px;
+  background-color:#aacdfd;
+}
+
+.learnMore{
+  color:#3f6ca9;
+  background-color:#aacdfd;
+  padding:20px;
+  display: flex;
+  justify-content:center;
+  font-size: 50px;
+  background-size: 1000px;
+}
+
+.education-container {
+  color:white;
+  display: flex;
+    padding-left:20px;
+  padding-right:20px;
+  padding-bottom:20px;
+  flex-direction: column;
+}
+
+.workplace-container {
+  color:white;
+  display: flex;
+  flex-direction: column;
+    padding:20px;
+}
+
+.families-container {
+  color:white;
+  display: flex;
+  flex-direction: column;
+  padding:20px;
+}
+
+.resources-resources{
+  background-color:#3f6ca9;
+}
+
+.resources{
+  display:flex;
+  background-color:#6494d7;
+  padding:20px;
+  color:white;
+  font-size:40px;
+  justify-content:center;
+}
+
+.education{
+  font-size:30px;
+}
+
+.families{
+  font-size:30px;
+}
+
+.workplace{
+  font-size:30px;
+}
+
+.education-link-1{
+  color:white;
+   font-size:20px;
+}
+
+.education-link-2{
+  color:white;
+   font-size:20px;
+}
+
+.education-link-3{
+  color:white;
+   font-size:20px;
+}
+
+.families-link-1{
+  color:white;
+   font-size:20px;
+}
+
+.families-link-2{
+  color:white;
+   font-size:20px;
+}
+
+.families-link-3{
+  color:white;
+   font-size:20px;
+}
+
+.workplace-link-1{
+  color:white;
+   font-size:20px;
+}
+
+.workplace-link-2{
+  color:white;
+   font-size:20px;
+}
+
+.workplace-link-3{
+  color:white;
+    font-size:20px;
+}
+
+.whatisneurodiversity{
+  color:white;
+  display: flex;
+  flex-direction: column;
+  padding:20px;
+}
+
+.whatisneurodiversitylink{
+  font-size:30px;
+  color:white;
+}
+
+.quiz-container{
+  display:flex;
+  justify-content:row;
+  background-color:#6494d7;
+  padding:20px;
+  color:white;
+  font-size:20px;
+}
+
+.quiz {
+  background-color: white ; 
+  color: #aacdfd ; 
+  border: transparent;
+}
+
+.quiz:hover {
+  background-color: #aacdfd ;
+  color: white;
+}
+
+.quiz {
+    font-family: 'Quicksand', sans-serif;
+    background-color:white;
+    color:#3f6ca9;
+    border-radius: 10px;
+  -moz-border-radius: 10px;
+  -webkit-border-radius: 10px;
+  width: 250px;
+ 
+        height: 50px;
+  font-size:30px;
+}
+
+.quiz-btn{
+        display:flex;
+  justify-content: flex-end;
+  margin-right: 30px;
+  padding:20px;
+}
+
+
+/* Style all font awesome icons */
+.fa {
+  padding: 20px;
+  font-size: 30px;
+  width: 30px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 90%;
+}
+
+/* Add a hover effect if you want */
+.fa:hover {
+  opacity: 0.7;
+}
+
+/* Set a specific color for each brand */
+
+/* Facebook */
+.fa-facebook {
+  width: 20px;
+  margin: 20px;
+  background: #3B5998;
+  color: white;
+}
+
+/* Twitter */
+.fa-twitter {
+  width: 20px;
+  margin: 20px;
+  background: #55ACEE;
+  color: white;
+}
+/* instagram */
+.fa-instagram {
+  margin: 20px;
+  width: 20px;
+  background: #d9a964;
+  color: white;
+}
+
+.socials {
+  padding: 20px;
+  background-color: #3f6ca9;
+  display: flex;
+  flex-direction: row;
+}
+
+.email {
+  padding: 10px;
+  color: white;
+  padding-left: 20px;
+}
+
+.logo-btn{
+            background-image: url(
+'hhttps://cdn.glitch.com/196dcd99-4b66-489d-9972-9d552946559a%2FIMG_4359.PNG?v=1623963854188');
+  border: transparent;
+  padding: 0;
+border: none;
+background: none;
+  padding:10px;
+}
+
+.logo:hover {
+  background-color: #aacdfd ;
+  color: white;
+}
+
+.logo {
+    font-family: 'Quicksand', sans-serif;
+    background-color:#aacdfd ;
+    color:#3f6ca9;
+  border: transparent;
+  padding:10px;
+}
+
+
+.headings{
+  display:flex;
+}
+h1.learnMore{
+  display:flex;
+ text-align:center;
+  margin-left:555px;
+}
